@@ -71,3 +71,4 @@
 69. Merge Two Sorted Lists ( LeetCode #21 )
 70. Remove Duplicates From the Sorted List ( Leetcode #83 )
 71. Solved 4 LeetCode problems 169, 53, 229, 152
+72. Solved LeetCode 75, 15, 31, 18
